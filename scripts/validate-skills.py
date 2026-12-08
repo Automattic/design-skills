@@ -56,6 +56,8 @@ def validate(root, tag=None):
         for destination in re.findall(r'\]\(([^)]+)\)', text):
             if re.match(r'^(?:[a-zA-Z][a-zA-Z0-9+.-]*:|#|//)', destination):
                 continue
+            if re.fullmatch(r'\{\{[a-zA-Z0-9_.]+\}\}', destination):
+                continue
             target = destination.split('#')[0]
             if not (file.parent / target).exists():
                 raise ValueError(f'Missing local link in {file.relative_to(root)}: {destination}')

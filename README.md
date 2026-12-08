@@ -10,6 +10,10 @@ Reusable design skills maintained by Automattic. Each skill includes instruction
 | [design-tokens](plugins/a8c-design/skills/design-tokens/SKILL.md) | Create and validate design tokens, themes, and platform outputs | File access and Python 3 for validation; Node.js/npm for optional builds |
 | [voiceover-scriptwriting](plugins/a8c-design/skills/voiceover-scriptwriting/SKILL.md) | Write, normalize, and time narration scripts | Python 3.10+ for bundled checks; provider access for optional audio generation |
 | [wpds-changes](plugins/a8c-design/skills/wpds-changes/SKILL.md) | Summarize public WordPress design system activity | Web/GitHub search and access to the current date |
+| [feedback-triage](plugins/a8c-design/skills/feedback-triage/SKILL.md) | Decide on feedback items and follow approved work through completion | Python 3 and a browser for the interactive page |
+| [define-primary-user](plugins/a8c-design/skills/define-primary-user/SKILL.md) | Define a primary segment and a behavioral recruitment filter | Product context and evidence supplied by the user |
+| [agentic-ux-copy](plugins/a8c-design/skills/agentic-ux-copy/SKILL.md) | Write and review interface copy using supplied voice guidance | Copy or a surface description; Python 3 for the optional linter |
+| [decision-gate-pack](plugins/a8c-design/skills/decision-gate-pack/SKILL.md) | Assemble an evidence-based continue, refine, or stop decision brief | Project context and available evidence; optional file access for saved records |
 
 ## Install
 

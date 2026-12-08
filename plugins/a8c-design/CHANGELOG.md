@@ -5,6 +5,20 @@ All notable changes to the `a8c-design` plugin will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.3.0] - 2026-12-08
+
+### Added
+
+- `define-primary-user` with its segmentation, constraint, and recruitment framework.
+- `agentic-ux-copy` with a blank voice template, writing references, examples, and Python linter.
+- `decision-gate-pack` with its decision brief template and optional document and messaging integrations.
+
+### Changed
+
+- Adapt the three new workflows to supplied evidence, user project storage, and available agent capabilities.
+- Keep research attribution as plain text in the UX copy guidelines and exclude completed brand profiles.
+- Document all ten public skills and their requirements.
+
 ## [2.2.0] - 2026-11-18
 
 ### Added
