@@ -12,12 +12,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `define-primary-user` with its segmentation, constraint, and recruitment framework.
 - `agentic-ux-copy` with a blank voice template, writing references, examples, and Python linter.
 - `decision-gate-pack` with its decision brief template and optional document and messaging integrations.
+- `feedback-consolidator` with a supplied-feedback workflow, selected source adapters, retained evidence, and optional scheduling and publishing.
 
 ### Changed
 
-- Adapt the three new workflows to supplied evidence, user project storage, and available agent capabilities.
+- Adapt the four new workflows to supplied evidence, user project storage, and available agent capabilities.
 - Keep research attribution as plain text in the UX copy guidelines and exclude completed brand profiles.
-- Document all ten public skills and their requirements.
+- Document all eleven public skills and their requirements.
 
 ## [2.2.0] - 2026-11-18
 

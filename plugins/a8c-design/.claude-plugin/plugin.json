@@ -1,7 +1,7 @@
 {
   "name": "a8c-design",
   "version": "2.3.0",
-  "description": "Reusable skills for design research, product copy, decision briefs, design tokens, mockups, voiceover scripts, WordPress updates, and feedback triage",
+  "description": "Reusable skills for design research, copy, decision briefs, tokens, mockups, voiceover scripts, WordPress updates, and feedback consolidation and triage",
   "author": {
     "name": "Noam Almosnino",
     "email": "noam.almosnino@automattic.com"
@@ -17,7 +17,8 @@
     "./skills/feedback-triage",
     "./skills/define-primary-user",
     "./skills/agentic-ux-copy",
-    "./skills/decision-gate-pack"
+    "./skills/decision-gate-pack",
+    "./skills/feedback-consolidator"
   ],
   "commands": []
 }

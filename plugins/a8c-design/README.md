@@ -1,6 +1,6 @@
 # a8c-design
 
-Portable design workflows maintained by Automattic. The `skills/` folder contains ten skills and their supporting files.
+Portable design workflows maintained by Automattic. The `skills/` folder contains eleven skills and their supporting files.
 
 | Skill | What it does | Example request |
 | --- | --- | --- |
@@ -14,6 +14,7 @@ Portable design workflows maintained by Automattic. The `skills/` folder contain
 | [define-primary-user](skills/define-primary-user/SKILL.md) | Define a primary user, constraints, and recruitment filter | Help define the primary user for our scheduling app. |
 | [agentic-ux-copy](skills/agentic-ux-copy/SKILL.md) | Write and review interface copy using supplied voice guidance | Review these empty states against our voice guide. |
 | [decision-gate-pack](skills/decision-gate-pack/SKILL.md) | Assemble a brief for a continue, refine, or stop decision | Prepare a decision brief from these prototype findings. |
+| [feedback-consolidator](skills/feedback-consolidator/SKILL.md) | Keep a rolling feedback document with evidence and decisions | Consolidate these review notes and refresh when I send more feedback. |
 
 ## Claude Code
 
@@ -24,7 +25,7 @@ Run these commands in a Claude Code session.
 /plugin install a8c-design@design-skills
 ```
 
-Invoke `/a8c-design:<skill-name>`, followed by your request. For example, use `/a8c-design:voiceover-scriptwriting` or `/a8c-design:wpds-changes week`. The plugin makes all ten skills available.
+Invoke `/a8c-design:<skill-name>`, followed by your request. For example, use `/a8c-design:voiceover-scriptwriting` or `/a8c-design:wpds-changes week`. The plugin makes all eleven skills available.
 
 ## Codex
 
@@ -63,6 +64,8 @@ For `define-primary-user`, supply product context and any evidence you have. It 
 For `agentic-ux-copy`, retain `references/` and `scripts/`. The linter uses dependency-free Python 3. Agents without code execution can apply the writing checks manually and say the script check was skipped. User-created voice profiles belong in your project or supplied context. The package includes a blank voice template.
 
 For `decision-gate-pack`, retain `references/brief-template.md`. It can work from supplied notes and return Markdown in chat. File access enables persistent review and archive records. Publishing documents, creating draft posts, and sending notifications use optional connected tools chosen by the user.
+
+For `feedback-consolidator`, retain `references/`. Supplied notes, transcripts, or comment exports support manual refresh in chat. File access enables persistent evidence and tracking records. Connected sources, durable scheduling, and external publishing are optional. The skill reports coverage and only confirms automated refresh after a task is actually created.
 
 The internal `product-jtbd-copy` workflow is available here as `jtbd-copy`, keeping the existing public skill name.
 
