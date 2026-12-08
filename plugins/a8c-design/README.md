@@ -1,6 +1,6 @@
 # a8c-design
 
-Portable design workflows maintained by Automattic. The `skills/` folder contains seven skills and their supporting files.
+Portable design workflows maintained by Automattic. The `skills/` folder contains eight skills and their supporting files.
 
 | Skill | What it does | Example request |
 | --- | --- | --- |
@@ -11,6 +11,7 @@ Portable design workflows maintained by Automattic. The `skills/` folder contain
 | [voiceover-scriptwriting](skills/voiceover-scriptwriting/SKILL.md) | Draft, normalize, and time spoken narration | Write a thirty-second product explainer for small business owners. |
 | [wpds-changes](skills/wpds-changes/SKILL.md) | Summarize changes and discussions in the WordPress design system | Summarize WordPress design system updates from the last week. |
 | [feedback-triage](skills/feedback-triage/SKILL.md) | Turn a call or review into a page where you decide on every point, then build the approved ones | Triage the transcript from yesterday's design review. |
+| [design-avatar](skills/design-avatar/SKILL.md) | Create a terminal ASCII avatar or a personalized name card | Make a terminal name card for Sam, @samdesign. |
 
 ## Claude Code
 
@@ -21,7 +22,7 @@ Run these commands in a Claude Code session.
 /plugin install a8c-design@design-skills
 ```
 
-Invoke `/a8c-design:<skill-name>`, followed by your request. For example, use `/a8c-design:voiceover-scriptwriting` or `/a8c-design:wpds-changes week`. The plugin makes all seven skills available.
+Invoke `/a8c-design:<skill-name>`, followed by your request. For example, use `/a8c-design:voiceover-scriptwriting` or `/a8c-design:wpds-changes week`. The plugin makes all eight skills available.
 
 ## Codex
 
@@ -54,6 +55,8 @@ For `voiceover-scriptwriting`, retain `references/` and `scripts/`. The bundled 
 For `wpds-changes`, provide the timespan in your request. The source instructions refer to Claude tool names such as `AskUserQuestion`, `Bash`, and `WebSearch`. In other agents, use their equivalent question, date, and web/GitHub search capabilities. It reads public WordPress repositories.
 
 For `feedback-triage`, retain `assets/`, `references/`, and `scripts/`. Rendering the triage page uses Python 3. In Claude Code signed in to claude.ai, the page is published as an Artifact with a shared store: decisions save as they're made and progress appears live. Elsewhere, the page is a self-contained HTML file to open in a browser. Choices stay in that browser until **Copy decisions** or **Download** hands them back, and the agent re-renders the page to show progress. Building the approved items needs a repository, git, and optionally `gh` for pull requests. The instructions use Claude tool names such as `Artifact`, `ArtifactData`, and `AskUserQuestion`; other agents use the local-file path and their own question tool.
+
+For `design-avatar`, name cards need only a supplied name and optional username or role. For image conversion, retain `scripts/`, use Python 3.9+, and install `scripts/requirements.txt` in your chosen Python environment. The bundled converter reads a local image, handles orientation and transparency, and prints terminal-sized text. Download a user-supplied image URL using the agent's available tools before conversion. If image access or execution is unavailable, the skill can create a name card.
 
 The internal `product-jtbd-copy` workflow is available here as `jtbd-copy`, keeping the existing public skill name.
 

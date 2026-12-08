@@ -5,6 +5,13 @@ All notable changes to the `a8c-design` plugin will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.3.0] - 2026-12-08
+
+### Added
+
+- `design-avatar` — create a terminal ascii avatar or a personalized name card.
+- Public instructions and supporting files for use across available agent capabilities.
+
 ## [2.2.0] - 2026-11-18
 
 ### Added
