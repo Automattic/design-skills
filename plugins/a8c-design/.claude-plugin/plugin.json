@@ -1,7 +1,7 @@
 {
   "name": "a8c-design",
-  "version": "2.2.0",
-  "description": "Reusable skills for product copy, design tokens, mockups, voiceover scripts, WordPress design system updates, and feedback triage",
+  "version": "2.3.0",
+  "description": "Reusable skills for product copy, design tokens, mockups, voiceover scripts, WordPress design system updates, and feedback triage, wp librarian",
   "author": {
     "name": "Noam Almosnino",
     "email": "noam.almosnino@automattic.com"
@@ -14,7 +14,8 @@
     "./skills/design-tokens",
     "./skills/voiceover-scriptwriting",
     "./skills/wpds-changes",
-    "./skills/feedback-triage"
+    "./skills/feedback-triage",
+    "./skills/wp-librarian"
   ],
   "commands": []
 }
