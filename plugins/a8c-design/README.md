@@ -17,6 +17,7 @@ Portable design workflows maintained by Automattic. The `skills/` folder contain
 | [agentic-ux-copy](skills/agentic-ux-copy/SKILL.md) | Write and review interface copy using supplied voice guidance | Review these empty states against our voice guide. |
 | [decision-gate-pack](skills/decision-gate-pack/SKILL.md) | Assemble a brief for a continue, refine, or stop decision | Prepare a decision brief from these prototype findings. |
 | [feedback-consolidator](skills/feedback-consolidator/SKILL.md) | Keep a rolling feedback document with evidence and decisions | Consolidate these review notes and refresh when I send more feedback. |
+| [design-avatar](skills/design-avatar/SKILL.md) | Create a terminal ASCII avatar or a personalized name card | Make a terminal name card for Sam, @samdesign. |
 
 ## Claude Code
 
@@ -72,6 +73,8 @@ For `agentic-ux-copy`, retain `references/` and `scripts/`. The linter uses depe
 For `decision-gate-pack`, retain `references/brief-template.md`. It can work from supplied notes and return Markdown in chat. File access enables persistent review and archive records. Publishing documents, creating draft posts, and sending notifications use optional connected tools chosen by the user.
 
 For `feedback-consolidator`, retain `references/`. Supplied notes, transcripts, or comment exports support manual refresh in chat. File access enables persistent evidence and tracking records. Connected sources, durable scheduling, and external publishing are optional. The skill reports coverage and only confirms automated refresh after a task is actually created.
+
+For `design-avatar`, name cards need only a supplied name and optional username or role. For image conversion, retain `scripts/`, use Python 3.9+, and install `scripts/requirements.txt` in your chosen Python environment. The bundled converter reads a local image, handles orientation and transparency, and prints terminal-sized text. Download a user-supplied image URL using the agent's available tools before conversion. If image access or execution is unavailable, the skill can create a name card.
 
 The internal `product-jtbd-copy` workflow is available here as `jtbd-copy`, keeping the existing public skill name.
 

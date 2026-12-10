@@ -18,6 +18,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `decision-gate-pack` with its decision brief template and optional document and messaging integrations.
 - `feedback-consolidator` with a supplied-feedback workflow, selected source adapters, retained evidence, and optional scheduling and publishing.
 
+- `design-avatar` — create a terminal ASCII avatar or a personalized name card.
+- Local Pillow-based image converter and name card instructions for `design-avatar`.
+
 ### Changed
 
 - Adapt the four new workflows to supplied evidence, user project storage, and available agent capabilities.

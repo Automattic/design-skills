@@ -17,6 +17,7 @@ Reusable design skills maintained by Automattic. Each skill includes instruction
 | [agentic-ux-copy](plugins/a8c-design/skills/agentic-ux-copy/SKILL.md) | Write and review interface copy using supplied voice guidance | Copy or a surface description; Python 3 for the optional linter |
 | [decision-gate-pack](plugins/a8c-design/skills/decision-gate-pack/SKILL.md) | Assemble an evidence-based continue, refine, or stop decision brief | Project context and available evidence; optional file access for saved records |
 | [feedback-consolidator](plugins/a8c-design/skills/feedback-consolidator/SKILL.md) | Consolidate feedback into a rolling record of themes, decisions, and gaps | Supplied feedback or selected connected sources; scheduling and publishing are optional |
+| [design-avatar](plugins/a8c-design/skills/design-avatar/SKILL.md) | Create a terminal ASCII avatar or a personalized name card | Name cards work in chat; image conversion needs Python 3.9+ and Pillow |
 
 ## Install
 
