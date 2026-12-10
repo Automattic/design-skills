@@ -1,6 +1,6 @@
 # Agentic design brief — [feature]
 
-*[Date] · Stage [stage] · Evidence [materials inspected, or description only]*
+*[Date] · Stage [stage] · Output supports [written framing, design file, prototype, or implementation] · Evidence [materials inspected, or description only]*
 
 ## Where you started
 
@@ -30,7 +30,7 @@
 
 ## Questions to resolve
 
-[Unknowns, competing options, and what evidence would help.]
+[Unknowns, competing options, what evidence would help, and each question's owner and next step, or "unassigned".]
 
 ## Considered, out of scope
 
@@ -45,6 +45,8 @@
 | Choice | Reason | Practice considered | Exception or follow-up |
 | --- | --- | --- | --- |
 | [To fill during the work] | | | |
+
+*Replace the placeholder row with the first decision. If no decisions exist yet, keep the row so the table is ready for the decisions check.*
 
 ## Coverage
 

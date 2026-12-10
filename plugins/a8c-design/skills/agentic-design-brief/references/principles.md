@@ -48,13 +48,13 @@ Consider where users encounter an AI interaction or generated output. Define an 
 
 Show when a result depends on incomplete evidence or probabilistic interpretation. Distinguish an uncertain answer from a verified calculation. Make the uncertainty understandable and perceivable, including for assistive-technology users, and provide an actionable unknown or insufficient-data state.
 
-### P11 Provide user control
-
-Identify the controls for automation, remembered preferences, and the product's continuing model of the user. Make those controls reachable from the relevant flow. Allow users to correct preferences and change the level of assistance as their needs change.
-
-### P12 Get consent in context
+### P11 Get consent in context
 
 Clarify what data or action is covered by the user's authorization. Show material scope changes when they arise and obtain the needed choice in context. Present the relevant recipient, data, and consequences in plain language. Avoid adding repeated confirmation to actions already authorized in scope.
+
+### P12 Provide user control
+
+Identify the controls for automation, remembered preferences, and the product's continuing model of the user. Make those controls reachable from the relevant flow. Allow users to correct preferences and change the level of assistance as their needs change.
 
 ### P13 Maintain an audit trail
 

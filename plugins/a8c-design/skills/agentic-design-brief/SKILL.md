@@ -12,7 +12,7 @@ This is a public adaptation of the internal design-brief workflow. The [publishe
 
 Read `references/principles.md` for the practice map, `references/tensions.md` for context-dependent choices, and `references/examples-index.md` when supplying an example. Its examples are illustrative scenarios. Do not present them as research findings or shipped-product evidence.
 
-Resolve bundled paths from this skill's installed folder. Return the result in chat by default. When the user requests files and writing is available, use their chosen project location. Suggested paths are `docs/design/agentic/<slug>-brief.md`, `<slug>-gaps.md`, and `<slug>-closeout.md`. Check existing files before creating or updating them, and preserve the original baseline and prior decision record.
+Resolve bundled paths from this skill's installed folder. Return the result in chat by default. When the user requests files and writing is available, use their chosen project location. Suggested paths are `docs/design/agentic/<slug>-brief.md` and `<slug>-closeout.md`. The brief's **Decision record** is the only record of decisions: decisions checks update it in place rather than writing a separate file. Check existing files before creating or updating them, and preserve the original baseline and prior decision record.
 
 ## Choose the mode
 
@@ -84,13 +84,13 @@ Use the existing brief and ask for missing answers to these questions.
 2. Which recommendation remains unresolved?
 3. What deliberate exception is the team making, if any?
 
-Append the answers to the decision record. Capture unresolved questions and their owner or next step when known. A response that nothing changed is a valid finding. Record it accurately.
+Append the answers to the **Decision record** table in the brief, replacing its placeholder row on the first entry. Do not create a separate decisions file. For each unresolved question, ask who owns it and what the next step is, and record "unassigned" when the designer does not know. A response that nothing changed is a valid finding. Record it accurately.
 
 If a design is supplied, use it for context while keeping the requested output focused on the decisions check. A critique or approval requires a separate request.
 
 ## Mode 3 — Close-out
 
-Read the brief and decision record when available. Ask for the missing close-out answers.
+Read the brief and its decision record when available. Ask for the missing close-out answers.
 
 1. One decision made differently because of the brief.
 2. Which recommendation reached the final design.

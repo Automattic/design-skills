@@ -14,8 +14,8 @@ Checked 2026-12-08. These scenarios illustrate design questions. They are hypoth
 | P8 | A write tool checks a permitted scope and validated parameters before accepting a change. |
 | P9 | A generated image retains provenance information when the user exports it for another audience. |
 | P10 | A forecast distinguishes measured inputs from an estimate and gives a useful insufficient-data state. |
-| P11 | A user can pause automation and correct a stored preference from the feature itself. |
-| P12 | A support escalation identifies which conversation data will be shared and with whom. |
+| P11 | A support escalation identifies which conversation data will be shared and with whom. |
+| P12 | A user can pause automation and correct a stored preference from the feature itself. |
 | P13 | An action record shows a confirmed change and the recovery options the product actually supports. |
 
 Public reading for further context includes the [Automattic agentic design practices](https://system.automattic.design/ai/design-best-practices-for-agentic-experiences/), [Microsoft HAX guidelines](https://www.microsoft.com/en-us/haxtoolkit/ai-guidelines/), and [WCAG quick reference](https://www.w3.org/WAI/WCAG22/quickref/).
