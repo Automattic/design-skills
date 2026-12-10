@@ -11,6 +11,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - `agentic-design-brief` — apply agentic interaction practices through a brief, decisions check, and close-out.
 - Practice map, trade-off guide, examples index, and brief template for `agentic-design-brief`, with public references in place of internal sources.
+- `wp-librarian` — research the public history and reasoning behind WordPress and Gutenberg decisions.
+- Public source list, research steps, and summary structure for `wp-librarian`, covering GitHub, Trac, Make WordPress, and the WordPress documentation.
 
 ## [2.2.0] - 2026-11-18
 
