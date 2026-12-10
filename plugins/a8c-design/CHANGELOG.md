@@ -10,7 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
 - `agentic-design-brief` — apply agentic interaction practices through a brief, decisions check, and close-out.
-- Public instructions and supporting files for use across available agent capabilities.
+- Practice map, trade-off guide, examples index, and brief template for `agentic-design-brief`, with public references in place of internal sources.
 
 ## [2.2.0] - 2026-11-18
 
