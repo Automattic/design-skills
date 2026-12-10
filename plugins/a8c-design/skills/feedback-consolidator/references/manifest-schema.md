@@ -73,7 +73,8 @@ cursors: {}                    # per source; advance after retaining its evidenc
 raw_item_ids: []
 decision_count: 0
 data_gap_count: 0
-gate_signal_fired: false
+gate_signal_fired: false      # signal already added for this artifact
+gate_signal_reasons: []       # retain the original reasons while the decision is pending
 discovered_context:
   seen_ids: []
   items: []
@@ -105,7 +106,7 @@ Do not invent an author, date, permalink, approval, or notification. Use null or
 
 ## Existing records
 
-Accept older manifests that contain `sources.fireflies`, `sources.granola`, or `sources.p2.urls` as selected meeting or web sources. Missing optional fields use the defaults above. Legacy auto-discovery settings require the user's explicit discovery scopes before searching. A stored cadence without a confirmed task ID stays manual until scheduling is configured.
+Treat meeting or web source fields in older manifests as selected sources. Missing optional fields use the defaults above. Legacy auto-discovery settings require the user's explicit discovery scopes before searching. A stored cadence without a confirmed task ID stays manual until scheduling is configured.
 
 If a state file exists without retained items, use the existing rolling document to recover only the evidence it contains and record the missing-history gap. Keep prior decisions visible. Request the original source or an export when exact evidence is needed.
 

@@ -6,6 +6,7 @@
 **Sources read:** {{sources_read}}
 **Refresh method:** {{confirmed_refresh_method}}
 **Output:** {{confirmed_output_location}}
+**Outcome metric:** {{outcome_metric_summary}}
 
 {{#if coverage_gaps}}
 **Coverage gaps:** {{coverage_gaps}}

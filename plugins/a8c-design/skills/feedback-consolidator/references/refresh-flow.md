@@ -143,24 +143,22 @@ Evaluate whether to fire the gate signal. Fire if ALL of the following are true:
 
 1. `gate_signal.enabled: true` in the manifest
 2. `gate_signal.stage` is `exploration` or `pre-ship`
-3. `gate_signal_fired` in state is `false` (fire once, not on every refresh)
+3. `gate_signal_fired` in state is `false` and there is no recorded continue, refine, or stop decision that resolves the gate
 4. At least ONE of:
    - 3 or more decisions have been made (project is converging)
    - 1 or more pending decisions with known dates have been open for > 7 days without resolution
    - The outcome metric is still null after 5+ successful refresh runs, counted in `state.successful_refresh_count`
    - A Linear issue in scope has moved to a status that implies readiness to ship (e.g. "In Review", "Ready for QA")
 
-When fired:
+On the first trigger, include the gate signal section with the specific conditions that triggered it. After the document is saved or returned, store those reasons as `state.gate_signal_reasons` and mark `state.gate_signal_fired: true`.
 
-- Mark `state.gate_signal_fired: true` after the rolling document containing the signal is saved or returned
-- Populate `gate_signal.reasons` in the template with the specific conditions that triggered it
-- Include the gate signal section in the rolling doc output
+On subsequent refreshes, keep the section visible with the stored reasons while the gate is enabled and the decision is pending, even if the original trigger no longer applies. For older state with a fired signal and no stored reasons, recover them from the prior document if available. Otherwise, state that the gate is pending and the original reasons are unavailable. Remove the section when the evidence records a continue, refine, or stop decision that resolves this gate, when the stage is `shipped`, or when the user disables the signal.
 
 ---
 
 ## 9. Save results and state
 
-1. Render `references/rolling-doc-template.md` from the merged evidence. Show sources read, coverage gaps, decisions, pending questions, and data gaps. Link to evidence when a real URL exists and use `source_ref` otherwise.
+1. Render `references/rolling-doc-template.md` from the merged evidence. Show sources read, coverage gaps, decisions, pending questions, and data gaps. Render the manifest's outcome metric with its label, target, baseline, and source when available. If it is null, show "Undecided". Link to evidence when a real URL exists and use `source_ref` otherwise.
 2. Save or return the rolling document and retain the evidence items. Keep the previous version recoverable while writing updates when the environment supports it.
 3. Persist updated state last. Advance each successful source cursor only for evidence retained in this run. Use the scheduler invocation ID or assign and retain a run ID for a manual refresh. Increment `successful_refresh_count` once per completed run with readable feedback and set `last_completed_run_id`. Reuse that ID on retries and skip the increment when it already matches. Retain cursors for failed sources. Derive decision and gap counts from the resulting document.
 4. Update configured external destinations using their stored IDs. If a new destination's creation is uncertain after a timeout, check whether it exists before creating another. Record success or failure per destination. A publication failure leaves the valid local or in-chat document available for a later retry.

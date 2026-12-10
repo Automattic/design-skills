@@ -11,6 +11,8 @@ Resolve `references/` and `scripts/` from this skill's installed folder. Save us
 
 ## Step 0 — Intake: ask before writing
 
+Establish what the screen can do before drafting. If the design or supplied context leaves this unclear, ask which actions are available, what happens after each action, and what constraints affect the copy.
+
 **Load the brand context** (audience, voice examples, anti-examples, hard constraints) if one was supplied — in the conversation, at `docs/content/voice/{brand}.md`, or at any path the user gives. Every copy decision must trace to it.
 
 **If none was supplied, ask for what already exists before asking the four questions below.** Most teams have a messaging guide, style guide, or voice-and-tone doc already. Ingesting one beats interviewing: see **Step 0.5**.

@@ -25,9 +25,9 @@ reviewer or the agent's self-check.
 """
 
 import argparse
-import os
 import re
 import sys
+from pathlib import Path
 
 # Single words that are always slop in UI copy. (word, hint)
 BANNED_WORDS = {
@@ -155,7 +155,8 @@ BANNED_PATTERNS = [
 
 # Opener words flagged only at the start of a line of copy.
 OPENER_RE = re.compile(
-    r"^(?:certainly|absolutely|sure|moreover|furthermore|additionally|interestingly|notably|importantly|indeed)\b[!,.:]?\s+",
+    r"^(?:certainly|absolutely|sure(?=[!,.:])|moreover|furthermore|"
+    r"additionally|interestingly|notably|importantly|indeed)\b[!,.:]?\s+",
     re.IGNORECASE,
 )
 
@@ -184,7 +185,7 @@ WORD_RES = {w: word_pattern(w) for w in list(BANNED_WORDS) + list(CHECK_WORDS)}
 CODE_FENCE_RE = re.compile(r"^\s*(?:```|~~~)")
 CODE_LINE_RES = [
     re.compile(r"!important"),
-    re.compile(r"^\s*(?://|/\*|\*/|#\s|<!--)"),
+    re.compile(r"^\s*(?://|/\*|\*/|<!--)"),
     re.compile(r"^\s*(?:import|from|const|let|var|function|class|def|return|export)\b"),
     re.compile(r"^\s*[.#]?[\w-]+(?:\s*,\s*[.#]?[\w-]+)*\s*\{"),   # CSS selector
     re.compile(r"^\s*[-\w]+\s*:\s*[^\s].*;\s*$"),                  # CSS declaration
@@ -193,7 +194,13 @@ CODE_LINE_RES = [
 ]
 
 
-def is_code(line: str) -> bool:
+HASH_COMMENT_RE = re.compile(r"^\s*#\s")
+COPY_PREFIX_RE = re.compile(r'''^\s*(?:(?:>|#{1,6}(?=\s)|[-+*](?=\s)|\d+[.)](?=\s)|[*_"'“‘])\s*)*''')
+
+
+def is_code(line: str, markdown: bool) -> bool:
+    if not markdown and HASH_COMMENT_RE.match(line):
+        return True
     return any(r.search(line) for r in CODE_LINE_RES)
 
 
@@ -229,7 +236,7 @@ def mask(line: str, allow_re):
     return allow_re.sub(lambda m: " " * len(m.group(0)), line)
 
 
-def lint(text: str, allow_re=None):
+def lint(text: str, allow_re=None, *, markdown=True):
     findings = []
     in_fence = False
     for lineno, raw in enumerate(text.splitlines(), start=1):
@@ -237,9 +244,10 @@ def lint(text: str, allow_re=None):
         if CODE_FENCE_RE.match(line):
             in_fence = not in_fence
             continue
-        if in_fence or not line.strip() or is_code(line):
+        if in_fence or not line.strip() or is_code(line, markdown):
             continue
-        norm = mask(re.sub(r"\s+", " ", line), allow_re)
+        copy = COPY_PREFIX_RE.sub("", line)
+        norm = mask(re.sub(r"\s+", " ", copy), allow_re)
 
         lowered = norm.lower()
         for word, hint in BANNED_WORDS.items():
@@ -289,8 +297,13 @@ def main() -> int:
     args = ap.parse_args()
 
     allow_files = list(args.allow_file)
-    if not allow_files and os.path.exists(DEFAULT_ALLOW_FILE):
-        allow_files = [DEFAULT_ALLOW_FILE]
+    copy_path = None if args.file == "-" else Path(args.file)
+    if not allow_files:
+        local_allow_file = Path.cwd() / DEFAULT_ALLOW_FILE
+        if copy_path is not None and (copy_path.parent / DEFAULT_ALLOW_FILE).is_file():
+            allow_files = [copy_path.parent / DEFAULT_ALLOW_FILE]
+        elif local_allow_file.is_file():
+            allow_files = [local_allow_file]
     allow_re = load_allowlist(allow_files, args.allow)
 
     try:
@@ -300,7 +313,8 @@ def main() -> int:
         print(f"error: cannot read {args.file}: {exc}", file=sys.stderr)
         return 1
 
-    findings = lint(text, allow_re)
+    markdown = copy_path is None or copy_path.suffix.lower() in {".md", ".markdown", ".mdown", ".mkd"}
+    findings = lint(text, allow_re, markdown=markdown)
     if not findings:
         print("CLEAN — no banned vocabulary, phrases, openers, or pattern tells found.")
         return 0

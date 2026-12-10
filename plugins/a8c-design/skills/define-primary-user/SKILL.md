@@ -12,6 +12,8 @@ Drive a structured Q&A in three steps. Each step has a clear input, a method, an
 1. If files are available, check whether `docs/research/INPUTS.md` exists in the current project. If yes, read it as the evidence pack. Otherwise accept an uploaded evidence file or work from the conversation. When file access is available but the inputs file is missing, ask the user:
    > "I don't see `docs/research/INPUTS.md`. Want to (a) create one now together, (b) point me at an equivalent file, or (c) run conversational-only with no repo grounding?"
 
+   If creating it, record the product or feature and desired outcome, the stated primary user, known hard constraints and friction surfaces, and relevant evidence with source references. Mark missing information as open questions.
+
    *(The skill uses `docs/research/` as the conventional home for the inputs file and the dated output. Create the directory if the user picks option (a). If the user's repo uses a different research-docs convention, ask where to write instead.)*
 2. Confirm the topic of this run (e.g., "primary user", "pricing-tier ICP"). The topic becomes part of the output filename.
 3. Announce: "Running define-primary-user for {topic}. I'll walk through three steps: segmentation map → ICP → recruitable filter."
@@ -79,7 +81,7 @@ Record which sources were actually checked. Keep assumptions distinguishable fro
 
 ## Output file
 
-When file writing is available, write to `docs/research/YYYY-MM-DD-primary-user-{topic}.md` in the user's project, or their chosen location. Derive `{topic}` from the run topic and use today's date. Otherwise return the same Markdown output in chat so the user can save it. Only report a file as saved after writing succeeds.
+When file writing is available, write to `docs/research/YYYY-MM-DD-primary-user-{topic}.md` in the user's project, or their chosen location. Use today's date and derive `{topic}` from the actual product, feature, or research question. If the user only supplied the skill name or no distinct topic, use `YYYY-MM-DD-primary-user.md`. Otherwise return the same Markdown output in chat so the user can save it. Only report a file as saved after writing succeeds.
 
 If a previous run exists, add `**Supersedes:** docs/research/<previous-file>.md` to the header.
 
@@ -111,6 +113,12 @@ Use this exact template:
 ---
 
 ## Step 2 — ICP
+
+### Ranking after hard constraints
+
+| Rank | Segment | Fit | Reachability | Value to the user and team | Evidence or gap |
+|---|---|---|---|---|---|
+| 1 | ... | ... | ... | ... | ... |
 
 ### Bullseye
 

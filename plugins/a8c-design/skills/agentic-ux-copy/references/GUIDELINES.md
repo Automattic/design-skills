@@ -117,7 +117,7 @@ cat generated.txt | python3 agentic-ux-copy/scripts/lint_slop.py -   # stdin
 python3 scripts/lint_slop.py copy.md --allow "Enhanced Conversions,Discover,journeys"
 ```
 
-A `.lint-slop-allow` file beside the copy (one term per line, `#` for comments) is picked up automatically, so CI and the agent agree. Record the same list in the brand file, section 6a.
+The linter looks for `.lint-slop-allow` beside the copy first, then in the working directory. With stdin it uses the working directory. Use one term per line and `#` for comments. An explicit `--allow-file` overrides automatic lookup. Record the same list in the brand file, section 6a.
 
 Code is skipped, so a stylesheet's `!important` is not read as an exclamation mark, and fenced code blocks are ignored wholesale.
 

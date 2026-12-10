@@ -38,6 +38,7 @@ Use `memory/decision-gate-pack/` in the user's project as the default storage lo
 Ask for the following if not already provided:
 
 - **Project name** — what is this POC called?
+- **Stage, start date, and designer** — what stage is the POC in, when did it start, and whose name should appear on the brief? Record unknown fields explicitly.
 - **Feedback summary** — a file, pasted notes, research summary, or connected document, if available.
 - **Decision log** — an existing project or initiative decision log, if available. Ask for its file, URL, or pasted content.
 - **Decision-maker** — who is this brief for? (name or role — e.g. "product lead", "review panel")
@@ -68,7 +69,7 @@ Run these in parallel:
 The following cannot be assembled from sources alone. Ask the designer directly, one question at a time:
 
 1. **Goal and hypothesis** — "What was this POC trying to achieve? What hypothesis were you testing?"
-2. **Outcome metric** — "Is there a metric you'll use to know if this succeeded? Even a rough one." (Skip if already supplied in the feedback summary.)
+2. **Outcome metric** — "Is there a metric you'll use to know if this succeeded? Even a rough one." (Skip if the feedback summary supplies a defined metric. If it says the metric is undecided, ask.)
 3. **Cost** — "Roughly how much time has gone into this? Any engineering involvement or dependencies created?"
 4. **Alternatives** — "What other approaches did you explore or rule out, and why?"
 5. **Recommendation** — "What's your call — kill, continue, or refine? And the main reason in one sentence."
