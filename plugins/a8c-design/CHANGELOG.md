@@ -9,8 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- `design-avatar` — create a terminal ascii avatar or a personalized name card.
-- Public instructions and supporting files for use across available agent capabilities.
+- `design-avatar` — create a terminal ASCII avatar or a personalized name card.
+- Local Pillow-based image converter and name card instructions for `design-avatar`.
 
 ## [2.2.0] - 2026-11-18
 
