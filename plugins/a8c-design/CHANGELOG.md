@@ -5,6 +5,13 @@ All notable changes to the `a8c-design` plugin will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.3.0] - 2026-12-08
+
+### Added
+
+- `agentic-design-brief` — apply agentic interaction practices through a brief, decisions check, and close-out.
+- Practice map, trade-off guide, examples index, and brief template for `agentic-design-brief`, with public references in place of internal sources.
+
 ## [2.2.0] - 2026-11-18
 
 ### Added
