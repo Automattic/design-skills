@@ -13,6 +13,10 @@ Portable design workflows maintained by Automattic. The `skills/` folder contain
 | [feedback-triage](skills/feedback-triage/SKILL.md) | Turn a call or review into a page where you decide on every point, then build the approved ones | Triage the transcript from yesterday's design review. |
 | [agentic-design-brief](skills/agentic-design-brief/SKILL.md) | Apply agentic interaction practices through a brief, decisions check, and close-out | Prepare a brief for our AI-assisted scheduling flow. |
 | [wp-librarian](skills/wp-librarian/SKILL.md) | Research the public history and reasoning behind WordPress and Gutenberg decisions | Research the history of block patterns and the alternatives discussed. |
+| [define-primary-user](skills/define-primary-user/SKILL.md) | Define a primary user, constraints, and recruitment filter | Help define the primary user for our scheduling app. |
+| [agentic-ux-copy](skills/agentic-ux-copy/SKILL.md) | Write and review interface copy using supplied voice guidance | Review these empty states against our voice guide. |
+| [decision-gate-pack](skills/decision-gate-pack/SKILL.md) | Assemble a brief for a continue, refine, or stop decision | Prepare a decision brief from these prototype findings. |
+| [feedback-consolidator](skills/feedback-consolidator/SKILL.md) | Keep a rolling feedback document with evidence and decisions | Consolidate these review notes and refresh when I send more feedback. |
 | [design-avatar](skills/design-avatar/SKILL.md) | Create a terminal ASCII avatar or a personalized name card | Make a terminal name card for Sam, @samdesign. |
 
 ## Claude Code
@@ -61,6 +65,14 @@ For `feedback-triage`, retain `assets/`, `references/`, and `scripts/`. Renderin
 For `agentic-design-brief`, retain `references/` and `assets/`. It works in chat from a feature description and can use a supplied design or repository when available. The package references published guidance and labeled illustrative examples. Save briefs and decision records in your project when file writing is available.
 
 For `wp-librarian`, use the current agent's web, repository, or CLI tools to read public WordPress sources. With no live research tools, supply source excerpts or exports. The skill distinguishes proposals, accepted decisions, experimental implementations, and releases, and identifies gaps in the public record.
+
+For `define-primary-user`, supply product context and any evidence you have. It can return its research document in chat or save it in your project. Connected research tools and web lookup are optional.
+
+For `agentic-ux-copy`, retain `references/` and `scripts/`. The linter uses dependency-free Python 3. Agents without code execution can apply the writing checks manually and say the script check was skipped. User-created voice profiles belong in your project or supplied context. The package includes a blank voice template.
+
+For `decision-gate-pack`, retain `references/brief-template.md`. It can work from supplied notes and return Markdown in chat. File access enables persistent review and archive records. Publishing documents, creating draft posts, and sending notifications use optional connected tools chosen by the user.
+
+For `feedback-consolidator`, retain `references/`. Supplied notes, transcripts, or comment exports support manual refresh in chat. File access enables persistent evidence and tracking records. Connected sources, durable scheduling, and external publishing are optional. The skill reports coverage and only confirms automated refresh after a task is actually created.
 
 For `design-avatar`, name cards need only a supplied name and optional username or role. For image conversion, retain `scripts/`, use Python 3.9+, and install `scripts/requirements.txt` in your chosen Python environment. The bundled converter reads a local image, handles orientation and transparency, and prints terminal-sized text. Download a user-supplied image URL using the agent's available tools before conversion. If image access or execution is unavailable, the skill can create a name card.
 

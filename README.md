@@ -13,6 +13,10 @@ Reusable design skills maintained by Automattic. Each skill includes instruction
 | [feedback-triage](plugins/a8c-design/skills/feedback-triage/SKILL.md) | Decide on feedback items and follow approved work | Python 3 and a browser for the interactive page |
 | [agentic-design-brief](plugins/a8c-design/skills/agentic-design-brief/SKILL.md) | Apply agentic interaction practices through a brief, decisions check, and close-out | Feature context; designs, repository access, and file persistence are optional |
 | [wp-librarian](plugins/a8c-design/skills/wp-librarian/SKILL.md) | Research the public history and reasoning behind WordPress and Gutenberg decisions | Web or repository research tools, or source excerpts supplied by the user |
+| [define-primary-user](plugins/a8c-design/skills/define-primary-user/SKILL.md) | Define a primary segment and a behavioral recruitment filter | Product context and evidence supplied by the user |
+| [agentic-ux-copy](plugins/a8c-design/skills/agentic-ux-copy/SKILL.md) | Write and review interface copy using supplied voice guidance | Copy or a surface description; Python 3 for the optional linter |
+| [decision-gate-pack](plugins/a8c-design/skills/decision-gate-pack/SKILL.md) | Assemble an evidence-based continue, refine, or stop decision brief | Project context and available evidence; optional file access for saved records |
+| [feedback-consolidator](plugins/a8c-design/skills/feedback-consolidator/SKILL.md) | Consolidate feedback into a rolling record of themes, decisions, and gaps | Supplied feedback or selected connected sources; scheduling and publishing are optional |
 | [design-avatar](plugins/a8c-design/skills/design-avatar/SKILL.md) | Create a terminal ASCII avatar or a personalized name card | Name cards work in chat; image conversion needs Python 3.9+ and Pillow |
 
 ## Install
