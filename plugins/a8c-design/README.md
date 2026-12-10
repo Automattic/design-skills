@@ -11,6 +11,7 @@ Portable design workflows maintained by Automattic. The `skills/` folder contain
 | [voiceover-scriptwriting](skills/voiceover-scriptwriting/SKILL.md) | Draft, normalize, and time spoken narration | Write a thirty-second product explainer for small business owners. |
 | [wpds-changes](skills/wpds-changes/SKILL.md) | Summarize changes and discussions in the WordPress design system | Summarize WordPress design system updates from the last week. |
 | [feedback-triage](skills/feedback-triage/SKILL.md) | Turn a call or review into a page where you decide on every point, then build the approved ones | Triage the transcript from yesterday's design review. |
+| [agentic-design-brief](skills/agentic-design-brief/SKILL.md) | Apply agentic interaction practices through a brief, decisions check, and close-out | Prepare a brief for our AI-assisted scheduling flow. |
 | [wp-librarian](skills/wp-librarian/SKILL.md) | Research the public history and reasoning behind WordPress and Gutenberg decisions | Research the history of block patterns and the alternatives discussed. |
 
 ## Claude Code
@@ -55,6 +56,8 @@ For `voiceover-scriptwriting`, retain `references/` and `scripts/`. The bundled 
 For `wpds-changes`, provide the timespan in your request. The source instructions refer to Claude tool names such as `AskUserQuestion`, `Bash`, and `WebSearch`. In other agents, use their equivalent question, date, and web/GitHub search capabilities. It reads public WordPress repositories.
 
 For `feedback-triage`, retain `assets/`, `references/`, and `scripts/`. Rendering the triage page uses Python 3. In Claude Code signed in to claude.ai, the page is published as an Artifact with a shared store: decisions save as they're made and progress appears live. Elsewhere, the page is a self-contained HTML file to open in a browser. Choices stay in that browser until **Copy decisions** or **Download** hands them back, and the agent re-renders the page to show progress. Building the approved items needs a repository, git, and optionally `gh` for pull requests. The instructions use Claude tool names such as `Artifact`, `ArtifactData`, and `AskUserQuestion`; other agents use the local-file path and their own question tool.
+
+For `agentic-design-brief`, retain `references/` and `assets/`. It works in chat from a feature description and can use a supplied design or repository when available. The package references published guidance and labeled illustrative examples. Save briefs and decision records in your project when file writing is available.
 
 For `wp-librarian`, use the current agent's web, repository, or CLI tools to read public WordPress sources. With no live research tools, supply source excerpts or exports. The skill distinguishes proposals, accepted decisions, experimental implementations, and releases, and identifies gaps in the public record.
 

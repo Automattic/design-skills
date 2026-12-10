@@ -11,6 +11,7 @@ Reusable design skills maintained by Automattic. Each skill includes instruction
 | [voiceover-scriptwriting](plugins/a8c-design/skills/voiceover-scriptwriting/SKILL.md) | Write, normalize, and time narration scripts | Python 3.10+ for bundled checks; provider access for optional audio generation |
 | [wpds-changes](plugins/a8c-design/skills/wpds-changes/SKILL.md) | Summarize public WordPress design system activity | Web/GitHub search and access to the current date |
 | [feedback-triage](plugins/a8c-design/skills/feedback-triage/SKILL.md) | Decide on feedback items and follow approved work | Python 3 and a browser for the interactive page |
+| [agentic-design-brief](plugins/a8c-design/skills/agentic-design-brief/SKILL.md) | Apply agentic interaction practices through a brief, decisions check, and close-out | Feature context; designs, repository access, and file persistence are optional |
 | [wp-librarian](plugins/a8c-design/skills/wp-librarian/SKILL.md) | Research the public history and reasoning behind WordPress and Gutenberg decisions | Web or repository research tools, or source excerpts supplied by the user |
 
 ## Install
