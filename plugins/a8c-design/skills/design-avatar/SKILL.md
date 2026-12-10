@@ -22,13 +22,15 @@ A supplied URL can be downloaded with the current agent's available tools. Save 
 
 ## 3. Convert an image
 
-Resolve `scripts/` from this skill's installed folder. Run the converter in a Python environment with the dependencies in `scripts/requirements.txt` installed.
+Resolve `scripts/` from this skill's installed folder. Run the converter in a Python environment with the dependencies in `scripts/requirements.txt` installed. If Pillow is missing, create a virtual environment in a temporary or scratch folder rather than the user's project, unless they ask otherwise, and install the requirements there:
 
 ```bash
-python3 <skill-folder>/scripts/image_to_ascii.py <image-file> --width 60
+python3 -m venv <temp-folder>/avatar-venv
+<temp-folder>/avatar-venv/bin/pip install -r <skill-folder>/scripts/requirements.txt
+<temp-folder>/avatar-venv/bin/python <skill-folder>/scripts/image_to_ascii.py <image-file> --width 60
 ```
 
-Use a width from 8 to 160 characters. The script handles image orientation and transparency and limits portrait height for terminal display. Animated inputs use their first frame. Add `--invert` when it improves contrast against the intended terminal background.
+Use a width from 8 to 160 characters. The script handles image orientation and transparency and limits portrait height for terminal display. Animated inputs use their first frame. By default, dark areas of the image become dense characters, which reads correctly on a light background. Add `--invert` for a dark terminal background. If the user has not said which they use, ask, or show the default and offer the inverted version.
 
 Copy the returned art verbatim into a fenced code block. If the converter fails, read its error. Use a valid local image and the documented dependencies when available. If conversion remains unavailable, explain that and offer a name card. Preserve the supplied image file.
 

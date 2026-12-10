@@ -19,7 +19,7 @@ def render(image_path, width, invert=False):
         ramp = '@%#*+=-:. '
         if invert:
             ramp = ramp[::-1]
-        pixels = list(image.getdata())
+        pixels = image.tobytes()
         rows = []
         for start in range(0, len(pixels), width):
             row = ''.join(ramp[value * (len(ramp) - 1) // 255] for value in pixels[start:start + width])
@@ -39,10 +39,12 @@ def main():
     if not 8 <= args.width <= 160:
         parser.error('--width must be between 8 and 160')
     try:
-        art = render(args.image, args.width, args.invert)
+        from PIL import Image
     except ImportError:
         parser.exit(1, 'Image conversion needs Pillow. Install scripts/requirements.txt in your Python environment.\n')
-    except (OSError, ValueError) as error:
+    try:
+        art = render(args.image, args.width, args.invert)
+    except (OSError, ValueError, Image.DecompressionBombError) as error:
         parser.exit(1, f'Could not convert the image: {error}\n')
     print(art)
 
