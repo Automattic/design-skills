@@ -9,8 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- `wp-librarian` — research the public history and reasoning behind wordpress and gutenberg decisions.
-- Public instructions and supporting files for use across available agent capabilities.
+- `wp-librarian` — research the public history and reasoning behind WordPress and Gutenberg decisions.
+- Public source list, research steps, and summary structure for `wp-librarian`, covering GitHub, Trac, Make WordPress, and the WordPress documentation.
 
 ## [2.2.0] - 2026-11-18
 
