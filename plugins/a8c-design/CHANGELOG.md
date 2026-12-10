@@ -9,6 +9,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- `agentic-design-brief` — apply agentic interaction practices through a brief, decisions check, and close-out.
+- Practice map, trade-off guide, examples index, and brief template for `agentic-design-brief`, with public references in place of internal sources.
+- `wp-librarian` — research the public history and reasoning behind WordPress and Gutenberg decisions.
+- Public source list, research steps, and summary structure for `wp-librarian`, covering GitHub, Trac, Make WordPress, and the WordPress documentation.
 - `define-primary-user` with its segmentation, constraint, and recruitment framework.
 - `agentic-ux-copy` with a blank voice template, writing references, examples, and Python linter.
 - `decision-gate-pack` with its decision brief template and optional document and messaging integrations.
@@ -18,7 +22,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Adapt the four new workflows to supplied evidence, user project storage, and available agent capabilities.
 - Keep research attribution as plain text in the UX copy guidelines and exclude completed brand profiles.
-- Document all eleven public skills and their requirements.
+- Document the public skills and their requirements.
 
 ## [2.2.0] - 2026-11-18
 

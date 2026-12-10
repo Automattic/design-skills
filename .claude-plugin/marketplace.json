@@ -11,7 +11,7 @@
   "plugins": [
     {
       "name": "a8c-design",
-      "description": "Reusable skills for design research, copy, decision briefs, tokens, mockups, voiceover scripts, WordPress updates, and feedback consolidation and triage",
+      "description": "Reusable skills for design research, interface copy, design and decision briefs, tokens, mockups, voiceover scripts, WordPress updates and history, and feedback consolidation and triage",
       "source": "./plugins/a8c-design",
       "version": "2.3.0",
       "author": {
@@ -28,6 +28,8 @@
         "./skills/voiceover-scriptwriting",
         "./skills/wpds-changes",
         "./skills/feedback-triage",
+        "./skills/agentic-design-brief",
+        "./skills/wp-librarian",
         "./skills/define-primary-user",
         "./skills/agentic-ux-copy",
         "./skills/decision-gate-pack",
